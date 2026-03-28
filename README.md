@@ -13,6 +13,14 @@ Sistema de recomendação de filmes usando **TensorFlow.js** com interface inspi
 - **📱 Design Responsivo**: Mobile, tablet e desktop
 - **🎨 Tema Escuro Netflix-Inspired**: Interface moderna e elegante
 
+## 📸 Screenshots
+
+### Tela de Login
+![Tela de Login](public/images/login_screen.png)
+
+### Tela Inicial
+![Tela Inicial](public/images/home_screen.png)
+
 ## 🏗️ Arquitetura
 
 ```
