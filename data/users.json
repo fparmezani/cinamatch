@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "name": "Ana Silva",
+    "email": "ana@email.com",
+    "password": "123456",
+    "age": 28,
+    "favoriteGenres": ["Romance", "Drama", "Comédia"],
+    "watchHistory": [
+      {"movieId": 51, "watchedAt": "2025-12-01T20:00:00Z"},
+      {"movieId": 53, "watchedAt": "2025-12-05T21:00:00Z"},
+      {"movieId": 12, "watchedAt": "2025-12-10T19:30:00Z"},
+      {"movieId": 55, "watchedAt": "2025-12-15T22:00:00Z"},
+      {"movieId": 16, "watchedAt": "2025-12-20T20:30:00Z"},
+      {"movieId": 21, "watchedAt": "2026-01-02T21:00:00Z"},
+      {"movieId": 30, "watchedAt": "2026-01-08T20:00:00Z"}
+    ],
+    "ratings": [
+      {"movieId": 51, "rating": 5},
+      {"movieId": 53, "rating": 5},
+      {"movieId": 12, "rating": 4},
+      {"movieId": 55, "rating": 5},
+      {"movieId": 16, "rating": 4},
+      {"movieId": 21, "rating": 3},
+      {"movieId": 30, "rating": 4}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Carlos Mendes",
+    "email": "carlos@email.com",
+    "password": "123456",
+    "age": 35,
+    "favoriteGenres": ["Ação", "Ficção Científica", "Super-Heróis"],
+    "watchHistory": [
+      {"movieId": 9, "watchedAt": "2025-11-10T20:00:00Z"},
+      {"movieId": 43, "watchedAt": "2025-11-15T21:00:00Z"},
+      {"movieId": 45, "watchedAt": "2025-11-20T22:00:00Z"},
+      {"movieId": 91, "watchedAt": "2025-12-01T19:00:00Z"},
+      {"movieId": 42, "watchedAt": "2025-12-10T20:00:00Z"},
+      {"movieId": 100, "watchedAt": "2025-12-20T21:30:00Z"},
+      {"movieId": 2, "watchedAt": "2026-01-05T20:00:00Z"},
+      {"movieId": 46, "watchedAt": "2026-01-15T21:00:00Z"},
+      {"movieId": 98, "watchedAt": "2026-02-01T20:00:00Z"}
+    ],
+    "ratings": [
+      {"movieId": 9, "rating": 5},
+      {"movieId": 43, "rating": 5},
+      {"movieId": 45, "rating": 5},
+      {"movieId": 91, "rating": 4},
+      {"movieId": 42, "rating": 5},
+      {"movieId": 100, "rating": 5},
+      {"movieId": 2, "rating": 4},
+      {"movieId": 46, "rating": 4},
+      {"movieId": 98, "rating": 4}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Beatriz Oliveira",
+    "email": "beatriz@email.com",
+    "password": "123456",
+    "age": 22,
+    "favoriteGenres": ["Terror", "Suspense/Thriller"],
+    "watchHistory": [
+      {"movieId": 32, "watchedAt": "2025-11-01T22:00:00Z"},
+      {"movieId": 33, "watchedAt": "2025-11-10T23:00:00Z"},
+      {"movieId": 34, "watchedAt": "2025-11-20T22:30:00Z"},
+      {"movieId": 61, "watchedAt": "2025-12-01T21:00:00Z"},
+      {"movieId": 65, "watchedAt": "2025-12-15T22:00:00Z"},
+      {"movieId": 38, "watchedAt": "2026-01-05T23:00:00Z"},
+      {"movieId": 66, "watchedAt": "2026-01-20T21:30:00Z"},
+      {"movieId": 40, "watchedAt": "2026-02-10T22:00:00Z"}
+    ],
+    "ratings": [
+      {"movieId": 32, "rating": 5},
+      {"movieId": 33, "rating": 4},
+      {"movieId": 34, "rating": 5},
+      {"movieId": 61, "rating": 5},
+      {"movieId": 65, "rating": 5},
+      {"movieId": 38, "rating": 3},
+      {"movieId": 66, "rating": 4},
+      {"movieId": 40, "rating": 4}
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Daniel Santos",
+    "email": "daniel@email.com",
+    "password": "123456",
+    "age": 45,
+    "favoriteGenres": ["Drama", "Documentário"],
+    "watchHistory": [
+      {"movieId": 11, "watchedAt": "2025-10-01T20:00:00Z"},
+      {"movieId": 13, "watchedAt": "2025-10-15T19:30:00Z"},
+      {"movieId": 18, "watchedAt": "2025-11-01T21:00:00Z"},
+      {"movieId": 85, "watchedAt": "2025-11-15T20:00:00Z"},
+      {"movieId": 82, "watchedAt": "2025-12-01T20:30:00Z"},
+      {"movieId": 17, "watchedAt": "2025-12-15T21:00:00Z"},
+      {"movieId": 89, "watchedAt": "2026-01-01T19:00:00Z"},
+      {"movieId": 20, "watchedAt": "2026-01-20T20:00:00Z"},
+      {"movieId": 14, "watchedAt": "2026-02-05T21:00:00Z"},
+      {"movieId": 88, "watchedAt": "2026-02-20T20:30:00Z"}
+    ],
+    "ratings": [
+      {"movieId": 11, "rating": 5},
+      {"movieId": 13, "rating": 5},
+      {"movieId": 18, "rating": 5},
+      {"movieId": 85, "rating": 5},
+      {"movieId": 82, "rating": 4},
+      {"movieId": 17, "rating": 5},
+      {"movieId": 89, "rating": 4},
+      {"movieId": 20, "rating": 4},
+      {"movieId": 14, "rating": 5},
+      {"movieId": 88, "rating": 4}
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Fernanda Costa",
+    "email": "fernanda@email.com",
+    "password": "123456",
+    "age": 19,
+    "favoriteGenres": ["Animação", "Comédia", "Super-Heróis"],
+    "watchHistory": [
+      {"movieId": 71, "watchedAt": "2025-11-01T15:00:00Z"},
+      {"movieId": 73, "watchedAt": "2025-11-10T16:00:00Z"},
+      {"movieId": 78, "watchedAt": "2025-11-20T14:00:00Z"},
+      {"movieId": 72, "watchedAt": "2025-12-01T15:30:00Z"},
+      {"movieId": 93, "watchedAt": "2025-12-10T20:00:00Z"},
+      {"movieId": 26, "watchedAt": "2025-12-20T21:00:00Z"},
+      {"movieId": 79, "watchedAt": "2026-01-05T16:00:00Z"},
+      {"movieId": 97, "watchedAt": "2026-01-15T21:00:00Z"}
+    ],
+    "ratings": [
+      {"movieId": 71, "rating": 5},
+      {"movieId": 73, "rating": 5},
+      {"movieId": 78, "rating": 5},
+      {"movieId": 72, "rating": 5},
+      {"movieId": 93, "rating": 4},
+      {"movieId": 26, "rating": 4},
+      {"movieId": 79, "rating": 3},
+      {"movieId": 97, "rating": 5}
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Gustavo Lima",
+    "email": "gustavo@email.com",
+    "password": "123456",
+    "age": 30,
+    "favoriteGenres": ["Ficção Científica", "Suspense/Thriller", "Ação"],
+    "watchHistory": [
+      {"movieId": 45, "watchedAt": "2025-10-15T20:00:00Z"},
+      {"movieId": 41, "watchedAt": "2025-11-01T21:00:00Z"},
+      {"movieId": 67, "watchedAt": "2025-11-15T22:00:00Z"},
+      {"movieId": 47, "watchedAt": "2025-12-01T20:30:00Z"},
+      {"movieId": 3, "watchedAt": "2025-12-10T21:00:00Z"},
+      {"movieId": 64, "watchedAt": "2026-01-01T20:00:00Z"},
+      {"movieId": 50, "watchedAt": "2026-01-20T21:30:00Z"}
+    ],
+    "ratings": [
+      {"movieId": 45, "rating": 5},
+      {"movieId": 41, "rating": 5},
+      {"movieId": 67, "rating": 4},
+      {"movieId": 47, "rating": 4},
+      {"movieId": 3, "rating": 4},
+      {"movieId": 64, "rating": 5},
+      {"movieId": 50, "rating": 5}
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Helena Rodrigues",
+    "email": "helena@email.com",
+    "password": "123456",
+    "age": 40,
+    "favoriteGenres": ["Romance", "Comédia", "Animação"],
+    "watchHistory": [
+      {"movieId": 54, "watchedAt": "2025-11-01T20:00:00Z"},
+      {"movieId": 52, "watchedAt": "2025-11-15T19:30:00Z"},
+      {"movieId": 24, "watchedAt": "2025-12-01T21:00:00Z"},
+      {"movieId": 76, "watchedAt": "2025-12-10T16:00:00Z"},
+      {"movieId": 60, "watchedAt": "2025-12-20T20:00:00Z"},
+      {"movieId": 28, "watchedAt": "2026-01-05T21:00:00Z"}
+    ],
+    "ratings": [
+      {"movieId": 54, "rating": 5},
+      {"movieId": 52, "rating": 4},
+      {"movieId": 24, "rating": 5},
+      {"movieId": 76, "rating": 5},
+      {"movieId": 60, "rating": 4},
+      {"movieId": 28, "rating": 4}
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Novo Usuário",
+    "email": "novo@email.com",
+    "password": "123456",
+    "age": 25,
+    "favoriteGenres": [],
+    "watchHistory": [],
+    "ratings": []
+  }
+]
