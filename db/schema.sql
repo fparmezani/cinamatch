@@ -42,7 +42,8 @@ CREATE TABLE IF NOT EXISTS watch_history (
     id SERIAL PRIMARY KEY,
     user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,
     movie_id INTEGER REFERENCES movies(id) ON DELETE CASCADE,
-    watched_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    watched_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE(user_id, movie_id)
 );
 
 -- Índices para performance

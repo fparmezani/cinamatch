@@ -83,8 +83,8 @@ Events.onUserLoggedIn(async (user) => {
             Events.dispatchRatingAdded({ movieId, rating });
         },
         onWatchMovie: async (movieId) => {
-            await watchHistoryService.addToHistory(user.id, movieId);
-            Events.dispatchWatchAdded({ movieId });
+            const result = await watchHistoryService.toggleHistory(user.id, movieId);
+            Events.dispatchWatchAdded({ movieId, action: result.action });
         },
         onLogout: async () => {
             await userService.logout();
@@ -164,12 +164,17 @@ Events.onRatingAdded(async (data) => {
 // Fluxo: Após assistir um filme
 // ============================================================
 Events.onWatchAdded(async (data) => {
-    console.log('📺 Filme adicionado ao histórico:', data);
+    console.log(`📺 Filme ${data.action === 'added' ? 'adicionado ao' : 'removido do'} histórico:`, data);
     if (currentUser) {
         const history = await watchHistoryService.getHistory(currentUser.id);
         const ratings = await ratingService.getUserRatings(currentUser.id);
         recView.setUserData(ratings, history);
         recView.renderHistory(history);
+
+        // Re-renderizar cards de filmes para atualizar badge "Visto"
+        if (allMovies.length > 0) {
+            recView.renderMovieRows(allMovies, movieService.groupByGenre(allMovies));
+        }
     }
 });
 

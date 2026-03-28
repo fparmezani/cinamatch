@@ -363,14 +363,29 @@ export class RecommendationView extends View {
             };
         });
 
-        // Watch buttons
+        // Watch buttons — toggle entre assistido e não assistido
         document.querySelectorAll('[data-action="watch"]').forEach(btn => {
-            btn.onclick = (e) => {
-                e.stopPropagation();
-                const movieId = parseInt(btn.dataset.id);
-                if (this.#onWatchMovie) this.#onWatchMovie(movieId);
+            const movieId = parseInt(btn.dataset.id);
+            const isWatched = this.#watchHistory.some(h => h.movieId === movieId);
+
+            // Definir estado visual inicial correto
+            if (isWatched) {
                 btn.textContent = '✓ Assistido';
                 btn.classList.add('watched');
+            } else {
+                // Só altera se for botão do modal (texto longo) vs card (ícone ▶)
+                if (!btn.classList.contains('btn-card-play')) {
+                    btn.textContent = '▶ Assistir';
+                    btn.classList.remove('watched');
+                }
+            }
+
+            btn.onclick = async (e) => {
+                e.stopPropagation();
+                if (this.#onWatchMovie) {
+                    await this.#onWatchMovie(movieId);
+                }
+                // O estado será atualizado pelo evento onWatchAdded que re-renderiza
             };
         });
 

@@ -208,17 +208,34 @@ app.get('/api/history/:userId', async (req, res) => {
     }
 });
 
-// Adicionar ao histórico
+// Alternar (toggle) filme no histórico — adiciona se não existe, remove se já existe
 app.post('/api/history', async (req, res) => {
     try {
         const { userId, movieId } = req.body;
-        await pool.query(
-            'INSERT INTO watch_history (user_id, movie_id) VALUES ($1, $2)',
+
+        // Verificar se já existe no histórico
+        const existing = await pool.query(
+            'SELECT id FROM watch_history WHERE user_id = $1 AND movie_id = $2',
             [userId, movieId]
         );
-        res.json({ success: true });
+
+        if (existing.rows.length > 0) {
+            // Já existe → remover (toggle off)
+            await pool.query(
+                'DELETE FROM watch_history WHERE user_id = $1 AND movie_id = $2',
+                [userId, movieId]
+            );
+            res.json({ success: true, action: 'removed' });
+        } else {
+            // Não existe → adicionar (toggle on)
+            await pool.query(
+                'INSERT INTO watch_history (user_id, movie_id) VALUES ($1, $2)',
+                [userId, movieId]
+            );
+            res.json({ success: true, action: 'added' });
+        }
     } catch (err) {
-        console.error('Erro ao salvar histórico:', err);
+        console.error('Erro ao alternar histórico:', err);
         res.status(500).json({ error: 'Erro interno' });
     }
 });
